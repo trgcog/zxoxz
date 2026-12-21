@@ -1,0 +1,9 @@
+# Releasing (for the maintainer)
+Needs the private signing key, kept offline and never in this repository.
+
+1. Build the share package zip (`tools/larpshare.py`).
+2. `python -I tools/larprelease.py manifest --package <zip> --version X.Y --exe-sha256 <hex> --translator <key> --url https://github.com/trgcog/zxoxz/releases/download/vX.Y/<zip name> --notes-url <release page> --precompile yes|no [--older <previous manifest.json>] --out manifest.json`
+   - a rare patch: add `--patch-package <patch zip> --patch-url <url> --patch-from <version>` (repeat for each version it applies to) and `--precompile no`. A patch is refused if a precompile would follow.
+3. `python -I tools/larprelease.py sign --manifest manifest.json --key <private.pem>` writes `manifest.sig`.
+4. `python -I tools/larprelease.py verify --manifest manifest.json --pub <public.xy>`.
+5. Create the release `vX.Y` with the zip(s), `manifest.json` and `manifest.sig`. The launcher reads `https://github.com/trgcog/zxoxz/releases/latest/download/manifest.json`, so the newest non-pre-release is what players see.

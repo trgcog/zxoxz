@@ -1,0 +1,6 @@
+# a signing key must never be committed
+*.pem
+*.key
+private*
+*.xy.private
+*.zip
