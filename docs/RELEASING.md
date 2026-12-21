@@ -7,3 +7,4 @@ Needs the private signing key, kept offline and never in this repository.
 3. `python -I tools/larprelease.py sign --manifest manifest.json --key <private.pem>` writes `manifest.sig`.
 4. `python -I tools/larprelease.py verify --manifest manifest.json --pub <public.xy>`.
 5. Create the release `vX.Y` with the zip(s), `manifest.json` and `manifest.sig`. The launcher reads `https://github.com/trgcog/zxoxz/releases/latest/download/manifest.json`, so the newest non-pre-release is what players see.
+6. **Keep the repository current, in the same task:** `gh repo edit trgcog/zxoxz --description "zxoxz vX.Y: <what it is>, a build of larp with frame-time fixes"`; set the README's "Latest release" line to vX.Y; check `PUBLIC_KEY.txt` still matches the key pinned in the launcher's `tools/zxupdate.ps1`; push. A release with a stale description or README is not finished.

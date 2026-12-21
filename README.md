@@ -2,6 +2,8 @@
 
 Release hub for **zxoxz**, a build of [larp](https://git.larpcity.xyz/larpcity/larp) with frame-time fixes. Builds are published on the **Releases** page; the launcher's update check reads them from there. This repository holds no game files.
 
+**Latest release:** none published yet.
+
 ## What each release holds
 | File | What it is |
 |---|---|
