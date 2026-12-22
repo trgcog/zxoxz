@@ -2,9 +2,9 @@
 
 Release hub for **zxoxz**, a build of [larp](https://git.larpcity.xyz/larpcity/larp) with frame-time fixes. Builds are published on the **Releases** page; the launcher's update check reads them from there. This repository holds no game files.
 
-**Latest version:** v8.0.1 (2026-12-22), a small patch for v8.0: faster at 1080p, and the launcher looks for updates each time it opens. v8.0 itself: a new shader translator, less work and less card memory per frame, new F9 and F10 screens, a redesigned launcher, and picture features such as HDR tone mapping and varied weather. On my RTX 4060 8 GB at 1440p native it runs at about 27 fps where v7.2 ran at 19 (standing at one spot). It needs a precompile of 15 to 20 minutes.
+**Latest version:** v8.0.2 (2026-12-22), a small patch for v8.0: better graphics card use where the processor sets the speed (1080p, for example), and the launcher looks for updates each time it opens. v8.0 itself: a new shader translator, less work and less card memory per frame, new F9 and F10 screens, a redesigned launcher, and picture features such as HDR tone mapping and varied weather. On my RTX 4060 8 GB at 1440p native it runs at about 27 fps where v7.2 ran at 19 (standing at one spot). It needs a precompile of 15 to 20 minutes.
 
-**Latest release:** [v8.0.1](https://github.com/trgcog/zxoxz/releases/latest). New here: download the full package, [`zxoxz-v80-share.zip`](https://github.com/trgcog/zxoxz/releases/download/v8.0/zxoxz-v80-share.zip), then press **U** in its launcher to get v8.0.1. Already on v8.0: press **U**. No new precompile.
+**Latest release:** [v8.0.2](https://github.com/trgcog/zxoxz/releases/latest). New here: download the full package, [`zxoxz-v80-share.zip`](https://github.com/trgcog/zxoxz/releases/download/v8.0/zxoxz-v80-share.zip), then press **U** in its launcher to get v8.0.2. Already on v8.0 or v8.0.1: press **U**. No new precompile.
 
 ## What each release holds
 | File | What it is |
