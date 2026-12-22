@@ -4,7 +4,7 @@ Release hub for **zxoxz**, a build of [larp](https://git.larpcity.xyz/larpcity/l
 
 **Latest version:** v8.0 (2026-12-22): a new shader translator, less work and less card memory per frame, new F9 and F10 screens, a redesigned launcher, and picture features such as HDR tone mapping and varied weather. On my RTX 4060 8 GB at 1440p native it runs at about 27 fps where v7.2 ran at 19 (standing at one spot). It needs a precompile of 15 to 20 minutes.
 
-**On the Releases page:** nothing yet. v8.0's package is not published here so far, so the launcher's update check finds nothing.
+**Latest release:** [v8.0](https://github.com/trgcog/zxoxz/releases/latest). Download `zxoxz-v80-share.zip`; the launcher's update check (v7.3 or later) finds it too.
 
 ## What each release holds
 | File | What it is |
