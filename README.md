@@ -2,7 +2,9 @@
 
 Release hub for **zxoxz**, a build of [larp](https://git.larpcity.xyz/larpcity/larp) with frame-time fixes. Builds are published on the **Releases** page; the launcher's update check reads them from there. This repository holds no game files.
 
-**Latest release:** none published yet.
+**Latest version:** v8.0 (2026-12-22): a new shader translator, less work and less card memory per frame, new F9 and F10 screens, a redesigned launcher, and picture features such as HDR tone mapping and varied weather. On my RTX 4060 8 GB at 1440p native it runs at about 27 fps where v7.2 ran at 19 (standing at one spot). It needs a precompile of 15 to 20 minutes.
+
+**On the Releases page:** nothing yet. v8.0's package is not published here so far, so the launcher's update check finds nothing.
 
 ## What each release holds
 | File | What it is |
