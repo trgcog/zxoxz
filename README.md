@@ -2,9 +2,9 @@
 
 Release hub for **zxoxz**, a build of [larp](https://git.larpcity.xyz/larpcity/larp) with frame-time fixes. Builds are published on the **Releases** page; the launcher's update check reads them from there. This repository holds no game files.
 
-**Latest version:** v8.0.2 (2026-12-22), a small patch for v8.0: better graphics card use where the processor sets the speed (1080p, for example), and the launcher looks for updates each time it opens. v8.0 itself: a new shader translator, less work and less card memory per frame, new F9 and F10 screens, a redesigned launcher, and picture features such as HDR tone mapping and varied weather. On my RTX 4060 8 GB at 1440p native it runs at about 27 fps where v7.2 ran at 19 (standing at one spot). It needs a precompile of 15 to 20 minutes.
+**Latest version:** v8.0.3 (2026-12-23), a small patch for v8.0: less needless work for the processor, and the game may use every core on Intel processors that mix fast and slow ones. It includes v8.0.2 (better graphics card use where the processor sets the speed, 1080p for example) and v8.0.1 (the launcher looks for updates each time it opens). v8.0 itself: a new shader translator, less work and less card memory per frame, new F9 and F10 screens, a redesigned launcher, and picture features such as HDR tone mapping and varied weather. On my RTX 4060 8 GB at 1440p native it runs at about 27 fps where v7.2 ran at 19 (standing at one spot). It needs a precompile of 15 to 20 minutes.
 
-**Latest release:** [v8.0.2](https://github.com/trgcog/zxoxz/releases/latest). New here: download the full package, [`zxoxz-v80-share.zip`](https://github.com/trgcog/zxoxz/releases/download/v8.0/zxoxz-v80-share.zip), then press **U** in its launcher to get v8.0.2. Already on v8.0 or v8.0.1: press **U**. No new precompile.
+**Latest release:** [v8.0.3](https://github.com/trgcog/zxoxz/releases/latest). New here: download the full package, [`zxoxz-v80-share.zip`](https://github.com/trgcog/zxoxz/releases/download/v8.0/zxoxz-v80-share.zip), then press **U** in its launcher to get v8.0.3. Already on v8.0, v8.0.1 or v8.0.2: press **U**. No new precompile.
 
 ## What each release holds
 | File | What it is |
@@ -24,4 +24,4 @@ Every release carries the full package, so a patch release is never required: th
 The launcher installs nothing whose signature or SHA-256 does not match. The signing key's public half is in [PUBLIC_KEY.txt](PUBLIC_KEY.txt) (64 bytes as hex, x then y, ECDSA P-256). The update check sends no identifier and no query; it can be turned off on the launcher's Tools page. If this key ever changes, the new one is announced with a new full release, never by an update the old key did not sign.
 
 ## Licence
-GPL-3.0 ([LICENSE](LICENSE)). The source of each released build is inside its package (`source\`).
+GPL-3.0 ([LICENSE](LICENSE)). The source of each released build is inside its package (`source\`); a patch that changes the program brings the changed source files with it.
